@@ -3,8 +3,36 @@
         "name": "ghgrfyyhgf",
         "age": 55,
         "email": "ghghg@email.com",
-        "pin": 8888,
+        "pin": "8888",
         "balance": 2400,
         "account_number": "456421203787"
+    },
+    {
+        "name": "Parikshit",
+        "age": 29,
+        "email": "praksht68@gmail.com",
+        "pin": "0101",
+        "balance": 1350.0,
+        "account_number": "63xz2G^",
+        "transactions": [
+            {
+                "type": "Initial Deposit",
+                "amount": 600.0,
+                "date": "2026-08-27 12:04:28",
+                "balance": 600.0
+            },
+            {
+                "type": "Deposit",
+                "amount": 850.0,
+                "date": "2026-08-27 12:05:23",
+                "balance": 1450.0
+            },
+            {
+                "type": "Withdrawal",
+                "amount": 100.0,
+                "date": "2026-08-27 12:10:20",
+                "balance": 1350.0
+            }
+        ]
     }
 ]
